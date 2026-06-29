@@ -6,3 +6,9 @@ Alguns meios de contato caso queria me informar algo:
 * [E-mail](matheuskeipper@gmail.com)
 * [Instagram](https://www.instagram.com/mkcard__?igsh=MWliZ2l3YXQ4d21rZw==)
 
+## Habilidades e Maestrias
+| Categoria | Tecnologias| Proficiência |
+| --- | --- | --- |
+| Linguagens | C#, SQL, CSS3, HTML5 | Intermediária |
+| Ferramentas | VS Code, Workbench, Notepad++ | Intermediária |
+| Sistemas | Windows, Linux | Intermediária |
