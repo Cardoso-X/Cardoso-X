@@ -11,4 +11,11 @@ Alguns meios de contato caso queria me informar algo:
 | --- | --- | --- |
 | Linguagens | C#, SQL, CSS3, HTML5 | Intermediária |
 | Ferramentas | VS Code, Workbench, Notepad++ | Intermediária |
-| Sistemas | Windows, Linux | Intermediária |
+| Sistemas | Windows, Linux | Intermediária | 
+
+## Objetivos e Metas
+- [x] Criar Portifólio Web no Github
+- [x] Ter Conhecimento Básico de Markdown
+- [x] Participar de um Projeto de Jogo em grupo pelo Github
+- [ ] Dominar o Estilo de Formatação Markdown
+- [ ] Se Formar no Ensino Médio Técnico
